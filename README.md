@@ -1,39 +1,132 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?lines=Hey%2C+I%27m+J1nxed7&center=true&vCenter=true&color=ffffff&background=0d1117&size=40&height=70" alt="J1nxed7" />
+  <img src="./assets/setup.gif" width="80%" alt="pixel art of a cozy tech corner at night" />
 </div>
 
-<br>
+###
 
-<p align="center">
-  <strong>Hobby developer</strong> · Based in Germany
+<p>
+  Welcome to my GitHub! I'm <b>Mike</b>, a hobby developer and sysadmin from Germany.
 </p>
 
-<hr>
+<p>
+  I started with Python because I wanted to know how computers and software actually work. Then came TypeScript and web stuff, databases, and at some point Linux, self-hosting and my own homelab. I still mess things up sometimes, but that's how I learn.
+</p>
 
-<p align="center">
-  I'm a self-taught developer from Germany. I wanted to understand how software and computers work, so I picked up Python to get started. From there it grew – more languages, more projects, and eventually self-hosting, homelab, and Linux. I still make a lot of mistakes and learn bit by bit, but I like where it's going. I keep most of my stuff in private repos, so don't expect much here.
-</p>   
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/hatscripts/circle-flags@2.7.0/flags/gb.svg" height="16" alt="English" />&nbsp; English
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/hatscripts/circle-flags@2.7.0/flags/de.svg" height="16" alt="German" />&nbsp; Deutsch
+</p>
 
-<hr>
+###
 
-<h3 align="center">🗂 Languages</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:30363d,50:FFFFFF,100:30363d&animation=scaleIn" alt="" />
 
-<div align="center">
-  <a href="https://github.com/3line4d?tab=repositories&q=&language=python"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
-  <a href="https://github.com/3line4d?tab=repositories&q=&language=typescript"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
-  <a href="https://github.com/3line4d?tab=repositories&q=&language=javascript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
-  <a href="https://github.com/3line4d?tab=repositories&q=&language=html"><img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" /></a>
-  <a href="https://github.com/3line4d?tab=repositories&q=&language=sql"><img src="https://img.shields.io/badge/SQL-00618A?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" /></a>
+###
+
+<p>
+  <i>If this profile looks a bit boring: most of my projects are in private repos. There's more going on than you can see here.</i>
+</p>
+
+<div>
+  <a href="https://discord.com/users/1161735559899791370" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Discord-FFFFFF?style=for-the-badge&logo=discord&logoColor=0d1117" />
+      <img height="36" src="https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=FFFFFF" alt="Discord" />
+    </picture>
+  </a>
+  <a href="mailto:info@j1nxed7.xyz">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=minutemailer&logoColor=0d1117" />
+      <img height="36" src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=minutemailer&logoColor=FFFFFF" alt="Email" />
+    </picture>
+  </a>
 </div>
 
-<br>
+###
 
-<h3 align="center">⚙️ Environment</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:30363d,50:FFFFFF,100:30363d&animation=twinkling" alt="" />
+
+###
+
+<h6 align="center">LANGUAGES</h6>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Proxmox-EE0000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox" />
+  <img src="https://skillicons.dev/icons?i=py&theme=dark" height="40" alt="Python" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" height="40" alt="JavaScript" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" height="40" alt="TypeScript" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=go&theme=dark" height="40" alt="Go" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=bash&theme=dark" height="40" alt="Bash" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" height="40" alt="HTML" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=css&theme=dark" height="40" alt="CSS" />
 </div>
 
+###
+
+<h6 align="center">FRAMEWORKS & RUNTIMES</h6>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="40" alt="Node.js" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" height="40" alt="React" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" height="40" alt="Next.js" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" height="40" alt="Tailwind CSS" />
+</div>
+
+###
+
+<h6 align="center">DATABASES</h6>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="40" alt="PostgreSQL" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="40" alt="MySQL" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="40" alt="MongoDB" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" height="40" alt="SQLite" />
+</div>
+
+###
+
+<h6 align="center">INFRASTRUCTURE</h6>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="40" alt="Linux" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" height="40" alt="Docker" />
+  <img width="12" />
+  <img src="./assets/proxmox.svg" height="40" alt="Proxmox" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=nginx&theme=dark" height="40" alt="Nginx" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" height="40" alt="Cloudflare" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=grafana&theme=dark" height="40" alt="Grafana" />
+</div>
+
+###
+
+<h6 align="center">TOOLS</h6>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" height="40" alt="Git" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" height="40" alt="GitHub" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" height="40" alt="GitHub Actions" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="40" alt="VS Code" />
+</div>
+
+###
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:30363d,50:FFFFFF,100:30363d&animation=fadeIn" alt="" />
