@@ -25,7 +25,7 @@
 ###
 
 <p>
-  <i>If this profile looks a bit boring: most of my projects are in private repos. There's more going on than you can see here.</i>
+  <i>If this profile looks a bit boring: most of my projects are in private repos.</i>
 </p>
 
 <div>
