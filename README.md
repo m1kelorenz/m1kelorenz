@@ -30,18 +30,8 @@
 </p>
 
 <div>
-  <a href="https://discord.com/users/1161735559899791370" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/discord-white.svg" />
-      <img height="36" src="./assets/discord-black.svg" alt="Discord" />
-    </picture>
-  </a>
-  <a href="mailto:info@j1nxed7.xyz">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/email-white.svg" />
-      <img height="36" src="./assets/email-black.svg" alt="Email" />
-    </picture>
-  </a>
+  <a href="https://discord.com/users/1161735559899791370" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/discord-white.svg" /><img height="36" src="./assets/discord-black.svg" alt="Discord" /></picture></a>
+  <a href="mailto:info@j1nxed7.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/email-white.svg" /><img height="36" src="./assets/email-black.svg" alt="Email" /></picture></a>
 </div>
 
 ###
