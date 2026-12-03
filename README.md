@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  I started with Python because I wanted to know how computers and software actually work. Then came TypeScript and web stuff, databases, and at some point Linux, self-hosting and my own homelab. I still mess things up sometimes, but that's how I learn.
+  I started with Python because I wanted to know how computers and software actually work. Then came TypeScript and web stuff, databases, and at some point Linux, self-hosting and my own homelab. I still mess things up sometimes, but that's how&nbsp;I&nbsp;learn.
 </p>
 
 <p align="center">
