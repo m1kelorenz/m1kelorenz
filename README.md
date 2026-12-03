@@ -32,14 +32,14 @@
 <div>
   <a href="https://discord.com/users/1161735559899791370" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Discord-FFFFFF?style=for-the-badge&logo=discord&logoColor=0d1117" />
-      <img height="36" src="https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=FFFFFF" alt="Discord" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/discord-white.svg" />
+      <img height="36" src="./assets/discord-black.svg" alt="Discord" />
     </picture>
   </a>
   <a href="mailto:info@j1nxed7.xyz">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=minutemailer&logoColor=0d1117" />
-      <img height="36" src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=minutemailer&logoColor=FFFFFF" alt="Email" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/email-white.svg" />
+      <img height="36" src="./assets/email-black.svg" alt="Email" />
     </picture>
   </a>
 </div>
