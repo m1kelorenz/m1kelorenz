@@ -13,6 +13,10 @@
   I started with Python because I wanted to know how computers and software actually work. Then came TypeScript and web stuff, databases, and at some point Linux, self-hosting and my own homelab. I still mess things up sometimes, but that's how&nbsp;I&nbsp;learn.
 </p>
 
+###
+
+<h6 align="center">SPOKEN LANGUAGES</h6>
+
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/hatscripts/circle-flags@2.7.0/flags/gb.svg" height="16" alt="English" />&nbsp; English
   &nbsp;&nbsp;&nbsp;
