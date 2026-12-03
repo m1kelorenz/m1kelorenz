@@ -29,9 +29,9 @@
   <i>If this profile looks a bit boring: most of my projects are in private repos.</i>
 </p>
 
-<div>
-  <a href="https://discord.com/users/1161735559899791370" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/discord-white.svg" /><img height="36" src="./assets/discord-black.svg" alt="Discord" /></picture></a>
-  <a href="mailto:info@j1nxed7.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/email-white.svg" /><img height="36" src="./assets/email-black.svg" alt="Email" /></picture></a>
+<div align="center">
+  <a href="https://discord.com/users/1161735559899791370" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/discord-dark.svg" /><img height="40" src="./assets/discord-light.svg" alt="Discord" /></picture></a>
+  <a href="mailto:info@j1nxed7.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/email-dark.svg" /><img height="40" src="./assets/email-light.svg" alt="Email" /></picture></a>
 </div>
 
 ###
