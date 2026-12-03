@@ -26,7 +26,7 @@
 ###
 
 <p align="center">
-  <i>If this profile looks a bit boring: most of my projects are in private repos.</i>
+  <i>Most of my projects are in private repos.</i>
 </p>
 
 <div align="center">
