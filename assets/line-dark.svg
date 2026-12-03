@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="3" viewBox="0 0 846 3" preserveAspectRatio="none">
+  <style>
+    rect { transform-box: fill-box; transform-origin: center; animation: grow 1.2s ease-out both; }
+    @keyframes grow { from { transform: scaleX(0); } }
+  </style>
+  <linearGradient id="g">
+    <stop offset="0" stop-color="#30363d"/>
+    <stop offset=".5" stop-color="#fff"/>
+    <stop offset="1" stop-color="#30363d"/>
+  </linearGradient>
+  <rect width="846" height="3" fill="url(#g)"/>
+</svg>

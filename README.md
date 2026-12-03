@@ -21,7 +21,10 @@
 
 ###
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:30363d,50:FFFFFF,100:30363d&animation=scaleIn" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/line-dark.svg" />
+  <img width="100%" height="3" src="./assets/line-light.svg" alt="" />
+</picture>
 
 ###
 
@@ -36,88 +39,69 @@
 
 ###
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:30363d,50:FFFFFF,100:30363d&animation=twinkling" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/line-dark.svg" />
+  <img width="100%" height="3" src="./assets/line-light.svg" alt="" />
+</picture>
 
 ###
 
 <h6 align="center">LANGUAGES</h6>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py&theme=dark" height="40" alt="Python" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js&theme=dark" height="40" alt="JavaScript" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts&theme=dark" height="40" alt="TypeScript" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=go&theme=dark" height="40" alt="Go" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bash&theme=dark" height="40" alt="Bash" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html&theme=dark" height="40" alt="HTML" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css&theme=dark" height="40" alt="CSS" />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/languages-dark.svg" />
+    <img height="40" src="./assets/stack/languages-light.svg" alt="Python, JavaScript, TypeScript, Go, Bash, HTML, CSS" />
+  </picture>
+</p>
 
 ###
 
 <h6 align="center">FRAMEWORKS & RUNTIMES</h6>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="40" alt="Node.js" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react&theme=dark" height="40" alt="React" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" height="40" alt="Next.js" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" height="40" alt="Tailwind CSS" />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/frameworks-dark.svg" />
+    <img height="40" src="./assets/stack/frameworks-light.svg" alt="Node.js, React, Next.js, Tailwind CSS" />
+  </picture>
+</p>
 
 ###
 
 <h6 align="center">DATABASES</h6>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="40" alt="PostgreSQL" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="40" alt="MySQL" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="40" alt="MongoDB" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" height="40" alt="SQLite" />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/databases-dark.svg" />
+    <img height="40" src="./assets/stack/databases-light.svg" alt="PostgreSQL, MySQL, MongoDB, SQLite" />
+  </picture>
+</p>
 
 ###
 
 <h6 align="center">INFRASTRUCTURE</h6>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="40" alt="Linux" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=docker&theme=dark" height="40" alt="Docker" />
-  <img width="12" />
-  <img src="./assets/proxmox.svg" height="40" alt="Proxmox" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nginx&theme=dark" height="40" alt="Nginx" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" height="40" alt="Cloudflare" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=grafana&theme=dark" height="40" alt="Grafana" />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/infrastructure-dark.svg" />
+    <img height="40" src="./assets/stack/infrastructure-light.svg" alt="Linux, Docker, Proxmox, Nginx, Cloudflare, Grafana" />
+  </picture>
+</p>
 
 ###
 
 <h6 align="center">TOOLS</h6>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=git&theme=dark" height="40" alt="Git" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" height="40" alt="GitHub" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" height="40" alt="GitHub Actions" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="40" alt="VS Code" />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/tools-dark.svg" />
+    <img height="40" src="./assets/stack/tools-light.svg" alt="Git, GitHub, GitHub Actions, VS Code" />
+  </picture>
+</p>
 
 ###
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:30363d,50:FFFFFF,100:30363d&animation=fadeIn" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/line-dark.svg" />
+  <img width="100%" height="3" src="./assets/line-light.svg" alt="" />
+</picture>
