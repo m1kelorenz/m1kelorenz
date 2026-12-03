@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=170&section=header&text=MIKE%20LORENZ&fontSize=52&fontAlignY=38&desc=DEVELOPER%20%2F%20SYSADMIN&descSize=20&descAlignY=62&color=0:0d1117%2C55:30363d%2C100:FFFFFF&fontColor=FFFFFF" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=170&section=header&text=MIKE%20LORENZ&fontSize=52&fontAlignY=38&desc=DEVELOPER%20%2F%20SYSADMIN&descSize=20&descAlignY=62&color=0:FFFFFF,55:d0d7de,100:0d1117&fontColor=0d1117" alt="Mike Lorenz" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=170&section=header&text=MIKE%20LORENZ&fontSize=52&fontAlignY=38&desc=DEVELOPER%20%2F%20SYSADMIN&descSize=14&descAlignY=62&color=0:0d1117%2C55:30363d%2C100:FFFFFF&fontColor=FFFFFF" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=170&section=header&text=MIKE%20LORENZ&fontSize=52&fontAlignY=38&desc=DEVELOPER%20%2F%20SYSADMIN&descSize=14&descAlignY=62&color=0:FFFFFF,55:d0d7de,100:0d1117&fontColor=0d1117" alt="Mike Lorenz" />
 </picture>
 
 ###
