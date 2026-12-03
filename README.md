@@ -5,15 +5,15 @@
 
 ###
 
-<p>
-  Welcome to my GitHub! I'm <b>Mike</b>, a hobby developer and sysadmin from Germany.
+<p align="center">
+  Welcome to my GitHub! I'm Mike, a hobby developer and sysadmin from Germany.
 </p>
 
-<p>
+<p align="center">
   I started with Python because I wanted to know how computers and software actually work. Then came TypeScript and web stuff, databases, and at some point Linux, self-hosting and my own homelab. I still mess things up sometimes, but that's how I learn.
 </p>
 
-<p>
+<p align="center">
   <img src="https://cdn.jsdelivr.net/gh/hatscripts/circle-flags@2.7.0/flags/gb.svg" height="16" alt="English" />&nbsp; English
   &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/hatscripts/circle-flags@2.7.0/flags/de.svg" height="16" alt="German" />&nbsp; Deutsch
